@@ -1,0 +1,200 @@
+{
+  "schema": "strategy-signals/v1",
+  "strategy": {
+    "id": "buyback_drift",
+    "name": "庫藏股宣告後漂移",
+    "rules_version": "25d1181db8b7",
+    "params": {
+      "hold_days": 20,
+      "slots": 20,
+      "stop_loss": -0.08,
+      "rotate_after_days": 10,
+      "exclude_purpose": [
+        "股權轉換"
+      ]
+    }
+  },
+  "trading_date": "2026-12-02",
+  "generated_at": "2026-12-02T13:40:01+08:00",
+  "status": "ready",
+  "entries": [
+    {
+      "code": "3224",
+      "name": "三顧",
+      "market": "上櫃",
+      "event": {
+        "type": "buyback_announcement",
+        "board_date": "2026-12-01",
+        "purpose": "轉讓股份予員工",
+        "buyback_price_low": 22.0,
+        "buyback_price_high": 43.0,
+        "planned_shares": 1000000,
+        "period": [
+          "2026-12-02",
+          "2027-02-01"
+        ]
+      },
+      "action": "buy",
+      "timing": "open",
+      "order_hint": {
+        "type": "limit",
+        "price": 32.15,
+        "prev_close": 29.25,
+        "price_basis": "12/01 收盤的漲停價（參加開盤集合競價，實際以開盤價成交）",
+        "window": "08:30–09:00 開盤集合競價"
+      },
+      "exit_rules": {
+        "hold_days": 20,
+        "planned_exit_date": "2026-12-31",
+        "exit_timing": "close",
+        "stop_loss": -0.08,
+        "stop_loss_basis": "收盤價相對自己的進場價；觸發後下一個交易日開盤賣出"
+      },
+      "model_portfolio_action": "未買（模型組合格數已滿）"
+    },
+    {
+      "code": "4441",
+      "name": "振大環球",
+      "market": "上市",
+      "event": {
+        "type": "buyback_announcement",
+        "board_date": "2026-12-01",
+        "purpose": "轉讓股份予員工",
+        "buyback_price_low": 135.0,
+        "buyback_price_high": 240.0,
+        "planned_shares": 500000,
+        "period": [
+          "2026-12-02",
+          "2027-02-01"
+        ]
+      },
+      "action": "buy",
+      "timing": "open",
+      "order_hint": {
+        "type": "limit",
+        "price": 195.5,
+        "prev_close": 178.0,
+        "price_basis": "12/01 收盤的漲停價（參加開盤集合競價，實際以開盤價成交）",
+        "window": "08:30–09:00 開盤集合競價"
+      },
+      "exit_rules": {
+        "hold_days": 20,
+        "planned_exit_date": "2026-12-31",
+        "exit_timing": "close",
+        "stop_loss": -0.08,
+        "stop_loss_basis": "收盤價相對自己的進場價；觸發後下一個交易日開盤賣出"
+      },
+      "model_portfolio_action": "未買（模型組合格數已滿）"
+    },
+    {
+      "code": "6509",
+      "name": "聚和",
+      "market": "上櫃",
+      "event": {
+        "type": "buyback_announcement",
+        "board_date": "2026-12-01",
+        "purpose": "維護公司信用及股東權益",
+        "buyback_price_low": 28.95,
+        "buyback_price_high": 67.18,
+        "planned_shares": 2000000,
+        "period": [
+          "2026-12-02",
+          "2027-02-01"
+        ]
+      },
+      "action": "buy",
+      "timing": "open",
+      "order_hint": {
+        "type": "limit",
+        "price": 45.45,
+        "prev_close": 41.35,
+        "price_basis": "12/01 收盤的漲停價（參加開盤集合競價，實際以開盤價成交）",
+        "window": "08:30–09:00 開盤集合競價"
+      },
+      "exit_rules": {
+        "hold_days": 20,
+        "planned_exit_date": "2026-12-31",
+        "exit_timing": "close",
+        "stop_loss": -0.08,
+        "stop_loss_basis": "收盤價相對自己的進場價；觸發後下一個交易日開盤賣出"
+      },
+      "model_portfolio_action": "未買（模型組合格數已滿）"
+    },
+    {
+      "code": "8074",
+      "name": "鉅橡",
+      "market": "上櫃",
+      "event": {
+        "type": "buyback_announcement",
+        "board_date": "2026-12-01",
+        "purpose": "轉讓股份予員工",
+        "buyback_price_low": 26.78,
+        "buyback_price_high": 68.52,
+        "planned_shares": 3600000,
+        "period": [
+          "2026-12-02",
+          "2027-02-01"
+        ]
+      },
+      "action": "buy",
+      "timing": "open",
+      "order_hint": {
+        "type": "limit",
+        "price": 44.25,
+        "prev_close": 40.25,
+        "price_basis": "12/01 收盤的漲停價（參加開盤集合競價，實際以開盤價成交）",
+        "window": "08:30–09:00 開盤集合競價"
+      },
+      "exit_rules": {
+        "hold_days": 20,
+        "planned_exit_date": "2026-12-31",
+        "exit_timing": "close",
+        "stop_loss": -0.08,
+        "stop_loss_basis": "收盤價相對自己的進場價；觸發後下一個交易日開盤賣出"
+      },
+      "model_portfolio_action": "未買（模型組合格數已滿）"
+    },
+    {
+      "code": "8421",
+      "name": "旭源",
+      "market": "上櫃",
+      "event": {
+        "type": "buyback_announcement",
+        "board_date": "2026-12-01",
+        "purpose": "轉讓股份予員工",
+        "buyback_price_low": 11.5,
+        "buyback_price_high": 17.0,
+        "planned_shares": 800000,
+        "period": [
+          "2026-12-02",
+          "2027-02-01"
+        ]
+      },
+      "action": "buy",
+      "timing": "open",
+      "order_hint": {
+        "type": "limit",
+        "price": 14.65,
+        "prev_close": 13.35,
+        "price_basis": "12/01 收盤的漲停價（參加開盤集合競價，實際以開盤價成交）",
+        "window": "08:30–09:00 開盤集合競價"
+      },
+      "exit_rules": {
+        "hold_days": 20,
+        "planned_exit_date": "2026-12-31",
+        "exit_timing": "close",
+        "stop_loss": -0.08,
+        "stop_loss_basis": "收盤價相對自己的進場價；觸發後下一個交易日開盤賣出"
+      },
+      "model_portfolio_action": "未買（模型組合格數已滿）"
+    }
+  ],
+  "model_portfolio": {
+    "slots": 20,
+    "capital_per_slot": 50000.0,
+    "exits": [],
+    "holdings_count": 20,
+    "note": "模型組合是策略驗證用的紙上交易（總資金 1,000,000 元、20 格）。每個人的持股不同，自己的出場請依 entries.exit_rules 用自己的成交價計算。"
+  },
+  "disclaimer": "本訊號為策略研究與紙上交易實驗的輸出，不構成投資建議；使用者自行決定是否交易並自負盈虧。"
+}

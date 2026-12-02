@@ -1,0 +1,24 @@
+{
+  "schema": "strategy-signals/v1",
+  "generated_at": "2026-12-02T13:40:01+08:00",
+  "strategies": [
+    {
+      "id": "buyback_drift",
+      "name": "庫藏股宣告後漂移",
+      "summary": "公司宣告買回自家股票後，股價平均會持續上漲一段時間；每件宣告隔天開盤進場、持有固定天數。",
+      "market": "台股現貨（上市＋上櫃）",
+      "frequency": "每個交易日；訊號在開盤前（約 07:30–08:10）更新",
+      "rules_version": "25d1181db8b7",
+      "latest_trading_date": "2026-12-02",
+      "latest_status": "ready",
+      "entries_today": 5,
+      "urls": {
+        "latest": "https://erik891213-hash.github.io/strategy-signals/v1/buyback_drift/latest.json",
+        "by_date": "https://erik891213-hash.github.io/strategy-signals/v1/buyback_drift/signals/YYYY-MM-DD.json",
+        "validation": "https://erik891213-hash.github.io/strategy-signals/v1/buyback_drift/validation.json",
+        "strategy": "https://erik891213-hash.github.io/strategy-signals/v1/buyback_drift/strategy.json"
+      }
+    }
+  ],
+  "disclaimer": "本訊號為策略研究與紙上交易實驗的輸出，不構成投資建議；使用者自行決定是否交易並自負盈虧。"
+}
