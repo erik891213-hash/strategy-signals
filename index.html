@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>策略訊號 API</title>
+<style>
+ body{font-family:"Noto Sans TC","Microsoft JhengHei",sans-serif;max-width:760px;margin:40px auto;padding:0 16px;color:#1c2430;line-height:1.7}
+ code{background:#f4f6f9;padding:1px 5px;border-radius:4px} table{border-collapse:collapse;width:100%}
+ td,th{border-bottom:1px solid #e3e8ef;padding:6px 4px;text-align:left} .muted{color:#5b6675;font-size:.9rem}
+</style>
+</head>
+<body>
+<h1>策略訊號 API</h1>
+<p>每個交易日開盤前更新的台股策略訊號（JSON）。用自己的程式下載，再用自己的券商帳號決定是否下單。</p>
+<table>
+<tr><th>用途</th><th>網址</th></tr>
+<tr><td>策略清單</td><td><a href="v1/index.json"><code>v1/index.json</code></a></td></tr>
+<tr><td>庫藏股宣告後漂移：最新訊號</td><td><a href="v1/buyback_drift/latest.json"><code>v1/buyback_drift/latest.json</code></a></td></tr>
+<tr><td>庫藏股宣告後漂移：策略驗證</td><td><a href="v1/buyback_drift/validation.json"><code>v1/buyback_drift/validation.json</code></a></td></tr>
+<tr><td>庫藏股宣告後漂移：規則</td><td><a href="v1/buyback_drift/strategy.json"><code>v1/buyback_drift/strategy.json</code></a></td></tr>
+</table>
+<p>格式說明與範例程式：<a href="https://github.com/erik891213-hash/strategy-signals">GitHub repo 的 README</a>。</p>
+<p class="muted">本訊號為策略研究與紙上交易實驗的輸出，不構成投資建議；使用者自行決定是否交易並自負盈虧。</p>
+</body>
+</html>
